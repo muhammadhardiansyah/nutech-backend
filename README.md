@@ -290,7 +290,7 @@ Muhammad Hardiansyah
 
 ## 📧 Contact
 
-Email: hrd@nutech-integrasi.com
+Email: m.hardiansyah24@gmail.com
 
 ---
 
